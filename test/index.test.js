@@ -1,6 +1,6 @@
 const test = require('node:test');
 const assert = require('node:assert');
-const circomlibjs = require('circomlibjs');
+const circomlibjs = require('@railgun-community/circomlibjs');
 const mod = require('../');
 const nativeAddon = require('../index.node')
 
