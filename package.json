@@ -23,7 +23,7 @@
     "Cargo.toml"
   ],
   "devDependencies": {
-    "circomlibjs": "hsg88/circomlibjs#ffjavascrip.0.1.0",
+    "@railgun-community/circomlibjs": "^0.0.8",
     "rimraf": "~5.0.1"
   },
   "scripts": {
