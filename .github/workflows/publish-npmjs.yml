@@ -21,11 +21,12 @@ jobs:
         run: cargo install nj-cli
       - run: npm install
       - run: rustc --print=target-list
-      - run: rustup target add arm-linux-android
+      - run: rustup target add arm-linux-androideabi
       - run: rustup target add aarch64-linux-android
       - run: rustup target add x86_64-linux-android
       - run: rustup target add x86_64-apple-ios
       - run: rustup target add aarch64-apple-ios
+      - run: rustup target add aarch64-apple-ios-sim
       - name: Prebuild for Android armv7
         run: npx prebuild-for-nodejs-mobile android-arm --sdk33 --verbose
       - name: Prebuild for Android arm64
