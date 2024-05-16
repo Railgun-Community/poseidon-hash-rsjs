@@ -46,7 +46,7 @@ Runs the unit tests.
 Make sure you have the cross-compilation targets supported:
 
 ```
-rustup target add arm-linux-android
+rustup target add arm-linux-androideabi
 ```
 
 ```
@@ -82,6 +82,10 @@ rustup target add x86_64-apple-ios
 
 ```
 rustup target add aarch64-apple-ios
+```
+
+```
+rustup target add aarch64-apple-ios-sim
 ```
 
 Then compile the prebuilds:
