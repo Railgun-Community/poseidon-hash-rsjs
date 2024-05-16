@@ -27,14 +27,14 @@ jobs:
       - run: rustup target add x86_64-apple-ios
       - run: rustup target add aarch64-apple-ios
       - run: rustup target add aarch64-apple-ios-sim
-      - name: Prebuild for Android armv7
-        run: npx prebuild-for-nodejs-mobile android-arm --sdk33 --verbose
-      - name: Prebuild for Android arm64
-        run: npx prebuild-for-nodejs-mobile android-arm64 --sdk33 --verbose
-      - name: Prebuild for Android x64
-        run: npx prebuild-for-nodejs-mobile android-x64 --sdk33 --verbose
       - name: Prebuild for iOS arm64
         run: npx prebuild-for-nodejs-mobile ios-arm64 --verbose
+      - name: Prebuild for Android arm64
+        run: npx prebuild-for-nodejs-mobile android-arm64 --sdk33 --verbose
+      - name: Prebuild for Android armv7
+        run: npx prebuild-for-nodejs-mobile android-arm --sdk33 --verbose
+      - name: Prebuild for Android x64
+        run: npx prebuild-for-nodejs-mobile android-x64 --sdk33 --verbose
       - name: Prebuild for iOS arm64 Simulator
         run: npx prebuild-for-nodejs-mobile ios-arm64-simulator --verbose
       - name: Prebuild for iOS x64 Simulator
