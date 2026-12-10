@@ -3,6 +3,7 @@ name = "poseidon-hash-rsjs"
 version = "0.1.0"
 authors = ["RAILGUN Contributors"]
 edition = "2018"
+resolver = "2"
 exclude = ["index.node"]
 
 [lib]
